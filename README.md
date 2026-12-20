@@ -1,6 +1,6 @@
 # Étude de Cas : Analyse Scalabilité/Performance des APIs Modernes à travers un Cas Réel de Gestion d’Hôtel
 
-Ouvrez le lab 182. Les quatre variantes utilisent le même schéma et les mêmes opérations PostgreSQL. Le serveur Java expose REST, SOAP et gRPC sur la boucle locale. Le serveur Apollo expose les mêmes opérations en GraphQL.
+Les quatre variantes utilisent le même schéma et les mêmes opérations PostgreSQL. Le serveur Java expose REST, SOAP et gRPC sur la boucle locale. Le serveur Apollo expose les mêmes opérations en GraphQL.
 
 1. Exportez `HOTEL_DB_PASSWORD` puis lancez `docker compose up -d --wait`.
 2. Dans un terminal, lancez `mvn -f server/pom.xml spring-boot:run`. Le schéma initialise le client et la chambre fictifs numéro 1.
