@@ -1,0 +1,21 @@
+syntax = "proto3";
+package hotel;
+option java_multiple_files = true;
+option java_package = "edu.mlia.hotel.proto";
+
+message Booking {
+  int64 id = 1;
+  int64 clientId = 2;
+  int64 roomId = 3;
+  string startDate = 4;
+  string endDate = 5;
+  string preferences = 6;
+}
+message BookingId { int64 id = 1; }
+message Removed { bool deleted = 1; }
+service HotelService {
+  rpc Create(Booking) returns (Booking);
+  rpc Read(BookingId) returns (Booking);
+  rpc Update(Booking) returns (Booking);
+  rpc Delete(BookingId) returns (Removed);
+}

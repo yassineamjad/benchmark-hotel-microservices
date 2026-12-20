@@ -1,0 +1,12 @@
+{
+  "name": "hotel-benchmark",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"graphql":"node graphql.mjs","bench":"node benchmark.mjs","ui":"vite","build":"vite build"},
+  "dependencies": {
+    "@apollo/server":"4.12.2","graphql":"16.11.0","pg":"8.16.3","xml-js":"1.6.11",
+    "@grpc/grpc-js":"1.13.4","@grpc/proto-loader":"0.7.15","react":"19.1.1","react-dom":"19.1.1"
+  },
+  "devDependencies": {"vite":"6.4.1"}
+}
